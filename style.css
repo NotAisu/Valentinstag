@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #eef2ff, #ecfeff);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: #0f172a;
+}
+
+.container {
+  width: min(560px, 100%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  border-radius: 18px;
+  padding: 22px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #334155;
+}
+
+.em {
+  font-weight: 700;
+}
+
+.gif-wrap {
+  margin: 10px auto 18px;
+  width: min(320px, 100%);
+}
+
+.button-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 6px;
+}
+
+.page-no3 .button-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 6px auto 0;
+}
+
+.page-no3 .yes-button {
+  transition: none !important;
+}
+
+.page-no3 .no-button {
+  transition: none !important;
+}
+
+.page-no3 body {
+  overflow: visible;
+}
+
+.page-no3 .container {
+  overflow: visible;
+}
+
+.btn {
+  appearance: none;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  background: #fff;
+  color: #1e293b;
+  box-shadow: 0.5rem 1rem 2rem rgba(0, 0, 0, 0.15);
+}
+
+.btn-yes {
+  background: #fbbf24;
+  color: #111;
+}
+
+.btn-no {
+  background: #fb7185;
+  color: #fff;
+}
+
+.yes-button {
+  background: #fbbf24;
+  color: #111;
+}
+
+.no-button {
+  background: #fb7185;
+  color: #fff;
+}
+
+.fineprint {
+  margin: 14px 0 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.firework {
+  position: fixed;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  animation: firework-explosion 1s ease-out forwards;
+}
+
+@keyframes firework-explosion {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--x), var(--y)) scale(0);
+    opacity: 0;
+  }
+}
+
+.page-yes {
+  overflow: hidden;
+}
